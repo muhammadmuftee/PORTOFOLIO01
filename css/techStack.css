@@ -1,0 +1,658 @@
+/* ==========================================
+   SKILLS SECTION
+========================================== */
+
+.skills-section {
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: clamp(72px, 9vh, 100px) 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-top: 1px solid #deddd8;
+}
+
+.skills-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: clamp(40px, 6vh, 56px);
+}
+
+.skills-content {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: clamp(36px, 5vw, 60px);
+  align-items: start;
+}
+
+/* STICKY LEFT COLUMN ON DESKTOP */
+.skills-heading {
+  position: sticky;
+  top: 72px;
+}
+
+.skills-heading h2 {
+  font-size: clamp(50px, 5.8vw, 82px);
+  line-height: 0.92;
+  letter-spacing: -0.06em;
+  font-weight: 900;
+}
+
+.skills-heading h2 span {
+  color: var(--blue);
+}
+
+.skills-heading p {
+  max-width: 340px;
+  margin-top: 20px;
+  color: var(--gray);
+  font-size: 14.5px;
+  line-height: 1.8;
+}
+
+.skills-decoration {
+  display: flex;
+  align-items: center;
+  margin-top: 32px;
+  gap: 14px;
+}
+
+.skills-decoration .blue-box {
+  width: 64px;
+  height: 64px;
+  background: var(--blue);
+  border-radius: 50%;
+}
+
+.skills-decoration .yellow-box {
+  width: 46px;
+  height: 46px;
+  background: var(--lime);
+  border-radius: 8px;
+}
+
+/* ==========================================
+   SKILLS GROUPS
+========================================== */
+
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.skill-group {
+  border-top: 1px solid var(--border-strong);
+  padding-top: 18px;
+}
+
+.skill-group-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.skill-group-header small {
+  font-size: 10px;
+  letter-spacing: 1.6px;
+  font-weight: 700;
+  color: var(--gray);
+  text-transform: uppercase;
+}
+
+.skill-group-header span {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--blue);
+}
+
+/* ==========================================
+   TECHNOLOGY CARDS GRID
+========================================== */
+
+.skill-items {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.skill-item {
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  cursor: pointer;
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.skill-item:hover {
+  background: #ffffff;
+  border-color: var(--blue);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(49, 87, 255, 0.12);
+}
+
+.skill-item:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.skill-icon-box {
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  background: #faf9f6;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.skill-item:hover .skill-icon-box {
+  background: #f0f3ff;
+  border-color: rgba(49, 87, 255, 0.25);
+}
+
+.skill-icon-box i {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.skill-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.skill-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--dark);
+  transition: color 0.25s ease;
+}
+
+.skill-hint {
+  font-size: 11px;
+  color: var(--gray);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: color 0.25s ease;
+}
+
+.skill-arrow {
+  display: inline-block;
+  transition: transform 0.25s ease;
+}
+
+.skill-item:hover .skill-hint {
+  color: var(--blue);
+}
+
+.skill-item:hover .skill-arrow {
+  transform: translate(2px, -2px);
+}
+
+/* ==========================================
+   JAVASCRIPT FEATURED BLUE PANEL
+========================================== */
+
+.skill-group.featured {
+  background: var(--blue);
+  padding: 20px;
+  border: none;
+  border-radius: 14px;
+}
+
+.skill-group.featured .skill-group-header {
+  margin-bottom: 14px;
+}
+
+.skill-group.featured .skill-group-header small,
+.skill-group.featured .skill-group-header span {
+  color: #ffffff;
+}
+
+.skill-group.featured .skill-items {
+  grid-template-columns: 1fr;
+}
+
+.skill-group.featured .skill-item {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  min-height: 76px;
+}
+
+.skill-group.featured .skill-icon-box {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.skill-group.featured .skill-icon-box i {
+  font-size: 32px;
+  color: #ffffff;
+}
+
+.skill-group.featured .skill-name {
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.skill-group.featured .skill-hint {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.skill-group.featured .skill-item:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  box-shadow: 0 12px 28px rgba(15, 25, 80, 0.22);
+}
+
+.skill-group.featured .skill-item:hover .skill-icon-box {
+  background: #edf0ff;
+  border-color: rgba(49, 87, 255, 0.2);
+}
+
+.skill-group.featured .skill-item:hover .skill-icon-box i {
+  color: var(--blue);
+}
+
+.skill-group.featured .skill-item:hover .skill-name {
+  color: var(--dark);
+}
+
+.skill-group.featured .skill-item:hover .skill-hint {
+  color: var(--blue);
+}
+
+/* ==========================================
+   SECTION FOOTER
+========================================== */
+
+.skills-footer {
+  margin-top: clamp(44px, 6vh, 64px);
+  padding-top: 20px;
+  border-top: 1px solid #deddd8;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: var(--gray);
+}
+
+/* ==========================================
+   INTERACTIVE TECH MODAL (BLUR BACKDROP)
+========================================== */
+
+/* Animasi backflip kartu */
+.tech-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  perspective: 1200px;
+  background: rgba(0, 0, 0, 0.35);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.5s ease;
+}
+
+.tech-modal-overlay.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.tech-modal-overlay.is-closing {
+  opacity: 0;
+  visibility: visible;
+  pointer-events: none;
+  transition: opacity 0.7s ease;
+}
+
+.tech-modal-card {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+  background: var(--bg);
+  color: var(--dark);
+  border: 1px solid var(--border-strong);
+  border-top: 4px solid var(--blue);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 24px 60px rgba(23, 23, 23, 0.22);
+  opacity: 0;
+  transform-origin: center center;
+  /* State awal: di posisi kartu asal (FLIP), kecil, dan terbalik -360deg */
+  transform:
+    translate(var(--flip-x, 0px), var(--flip-y, 24px))
+    scale(var(--flip-sx, 0.88), var(--flip-sy, 0.88))
+    rotateX(-360deg);
+  will-change: transform, opacity;
+  /* JANGAN pakai backface-visibility: hidden agar putaran penuh tidak hilang di tengah */
+}
+
+/* Saat JS mengukur posisi target: kartu tanpa transform */
+.tech-modal-overlay.is-preparing .tech-modal-card {
+  transform: none;
+  opacity: 0;
+  transition: none;
+}
+
+/* Saat JS memasang posisi awal tanpa transisi */
+.tech-modal-overlay.is-ready .tech-modal-card {
+  opacity: 0;
+  transition: none;
+}
+
+/* BUKA: terbang ke tengah sambil salto ke belakang */
+.tech-modal-overlay.is-open .tech-modal-card {
+  opacity: 1;
+  transform: translate(0, 0) scale(1, 1) rotateX(0deg);
+  transition:
+    transform 0.75s cubic-bezier(0.34, 1.2, 0.64, 1),
+    opacity 0.25s ease;
+}
+
+/* TUTUP: kembali ke kartu asal, salto lagi searah (0 -> 360deg) */
+.tech-modal-overlay.is-closing .tech-modal-card {
+  opacity: 0;
+  transform:
+    translate(var(--flip-x, 0px), var(--flip-y, 24px))
+    scale(var(--flip-sx, 0.88), var(--flip-sy, 0.88))
+    rotateX(360deg);
+  transition:
+    transform 0.75s cubic-bezier(0.34, 1.2, 0.64, 1),
+    opacity 0.3s ease 0.45s;
+}
+
+/* Animasi bertahap isi modal setelah kartu terbuka ~50% */
+.tech-modal-icon,
+.tech-modal-badge,
+.tech-modal-heading h3,
+.tech-modal-desc,
+.tech-modal-uses {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tech-modal-overlay.is-open .tech-modal-icon {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.45s;
+}
+
+.tech-modal-overlay.is-open .tech-modal-badge {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.52s;
+}
+
+.tech-modal-overlay.is-open .tech-modal-heading h3 {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.59s;
+}
+
+.tech-modal-overlay.is-open .tech-modal-desc {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.66s;
+}
+
+.tech-modal-overlay.is-open .tech-modal-uses {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.73s;
+}
+
+.tech-modal-overlay.is-closing .tech-modal-icon,
+.tech-modal-overlay.is-closing .tech-modal-badge,
+.tech-modal-overlay.is-closing .tech-modal-heading h3,
+.tech-modal-overlay.is-closing .tech-modal-desc,
+.tech-modal-overlay.is-closing .tech-modal-uses {
+  opacity: 0;
+  transform: translateY(6px);
+  transition-duration: 0.18s;
+  transition-delay: 0s;
+}
+
+.tech-modal-card:focus {
+  outline: none;
+}
+
+.tech-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--dark);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.tech-modal-close:hover {
+  background: var(--dark);
+  color: #ffffff;
+  border-color: var(--dark);
+}
+
+.tech-modal-close:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.tech-modal-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-right: 40px;
+}
+
+.tech-modal-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tech-modal-icon i {
+  font-size: 32px;
+  line-height: 1;
+}
+
+.tech-modal-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.tech-modal-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  background: var(--lime);
+  color: var(--dark);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.tech-modal-heading h3 {
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  color: var(--dark);
+  line-height: 1.1;
+}
+
+.tech-modal-desc {
+  margin-top: 18px;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: #555;
+}
+
+.tech-modal-uses {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.tech-modal-uses h4 {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+
+.tech-modal-uses ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tech-modal-uses li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--dark);
+}
+
+.tech-modal-uses li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.58em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 992px) {
+  .skills-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .skills-heading {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .skills-section {
+    padding: 68px 6%;
+  }
+
+  .skills-header {
+    margin-bottom: 36px;
+  }
+
+  .skills-heading h2 {
+    font-size: clamp(44px, 11vw, 62px);
+    letter-spacing: -0.05em;
+  }
+
+  .skills-decoration {
+    margin-top: 22px;
+  }
+
+  .skills-footer {
+    margin-top: 40px;
+  }
+}
+
+@media (max-width: 520px) {
+  .skill-items {
+    grid-template-columns: 1fr;
+  }
+
+  .tech-modal-card {
+    padding: 22px;
+  }
+
+  .tech-modal-heading h3 {
+    font-size: 21px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-item,
+  .skill-icon-box,
+  .skill-arrow,
+  .tech-modal-overlay,
+  .tech-modal-card,
+  .tech-modal-icon,
+  .tech-modal-badge,
+  .tech-modal-heading h3,
+  .tech-modal-desc,
+  .tech-modal-uses {
+    animation: none !important;
+    transition: none !important;
+    transition-delay: 0s !important;
+  }
+
+  .tech-modal-overlay.is-open .tech-modal-card {
+    opacity: 1;
+    transform: none;
+  }
+
+  .tech-modal-overlay.is-open .tech-modal-icon,
+  .tech-modal-overlay.is-open .tech-modal-badge,
+  .tech-modal-overlay.is-open .tech-modal-heading h3,
+  .tech-modal-overlay.is-open .tech-modal-desc,
+  .tech-modal-overlay.is-open .tech-modal-uses {
+    opacity: 1;
+    transform: none;
+  }
+}
