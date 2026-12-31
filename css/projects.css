@@ -4,14 +4,13 @@
 ========================================== */
 
 .projects-page {
-  height: 100vh;
-  height: 100svh;
-  height: 100dvh;
+  min-height: 100vh;
+  min-height: 100svh;
+  min-height: 100dvh;
   padding: clamp(18px, 2.8vh, 32px) 8% clamp(16px, 2.4vh, 28px);
   display: flex;
   flex-direction: column;
   gap: clamp(16px, 3vh, 40px);
-  overflow: hidden;
 }
 
 nav,
