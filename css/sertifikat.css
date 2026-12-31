@@ -21,14 +21,12 @@ body {
 }
 
 .certificates-page {
-    width: 100%;
-    height: 100vh;
-    height: 100svh;
-    min-height: 600px;
-    padding: 0 8%;
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 0 8%;
+  display: flex;
+  flex-direction: column;
 }
 
 /* HEADER */
@@ -476,7 +474,6 @@ body {
     .certificates-page {
         height: auto;
         min-height: 100svh;
-        overflow: hidden;
         padding: 0 6%;
     }
 
